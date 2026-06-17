@@ -1,0 +1,68 @@
+BARBEARIA MR. MAGNO
+Sistema de Reativacao de Clientes
+==================================================
+
+[1] Rafael Souza
+Telefone: 62991110002
+Status: INATIVO
+Dias sem visita: 75 dias
+Mensagem:
+Oi Rafael Souza! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 75 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[2] Bruno Almeida
+Telefone: 62991110003
+Status: INATIVO
+Dias sem visita: 129 dias
+Mensagem:
+Oi Bruno Almeida! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 129 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[3] Diego Martins
+Telefone: 62991110004
+Status: EM RISCO
+Dias sem visita: 34 dias
+Mensagem:
+Oi Diego Martins, tudo bem? Faz 34 dias que a gente nao te ve por aqui na Barbearia Mr. Magno. Que tal agendar um horario essa semana? Chama a gente no WhatsApp e garante o seu!
+--------------------------------------------------
+
+[4] Thiago Lima
+Telefone: 62991110005
+Status: INATIVO
+Dias sem visita: 175 dias
+Mensagem:
+Oi Thiago Lima! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 175 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[5] Lucas Ferreira
+Telefone: 62991110006
+Status: INATIVO
+Dias sem visita: 108 dias
+Mensagem:
+Oi Lucas Ferreira! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 108 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[6] Felipe Rocha
+Telefone: 62991110008
+Status: INATIVO
+Dias sem visita: 155 dias
+Mensagem:
+Oi Felipe Rocha! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 155 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[7] Anderson Neves
+Telefone: 62991110009
+Status: INATIVO
+Dias sem visita: 84 dias
+Mensagem:
+Oi Anderson Neves! Sentimos sua falta na Barbearia Mr. Magno. Ja faz 84 dias desde sua ultima visita. Que tal dar um up no visual? Temos horarios disponiveis e estamos esperando voce. Chama a gente!
+--------------------------------------------------
+
+[8] Rodrigo Pinto
+Telefone: 62991110010
+Status: EM RISCO
+Dias sem visita: 49 dias
+Mensagem:
+Oi Rodrigo Pinto, tudo bem? Faz 49 dias que a gente nao te ve por aqui na Barbearia Mr. Magno. Que tal agendar um horario essa semana? Chama a gente no WhatsApp e garante o seu!
+--------------------------------------------------
+
